@@ -21,11 +21,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/bf1757c5584a85325327533f7bbcc617efd47d2f20f8baf169c069a3265d87ca.png"
   },
   {
-    "symbol": "AFRMc",
-    "name": "Affirm Holdings, Inc.",
-    "address": "0xb200000000000000000000896d4cf2f1866d9bce",
+    "symbol": "ALABc",
+    "name": "Astera Labs, Inc.",
+    "address": "0xb200000000000000000000476c5a355abe1a2794",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/1ff7889c1181cc8f0f1320789cf3e704c4641efa56220ca4caef58a041257b18.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/3aa9f6c894d4c5d1747e6b979a6835d1e5e01ea3a40131dd6d3d07229a4620bd.png"
   },
   {
     "symbol": "AMDc",
@@ -33,6 +33,27 @@
     "address": "0xb2000000000000000000000d8ce462e99ee7a47b",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/15a01962474463e33042583faa6ddaa2ca493101d56d49337b8f7530ecf10a50.png"
+  },
+  {
+    "symbol": "AMGNc",
+    "name": "Amgen Inc.",
+    "address": "0xb20000000000000000000049d38a179c97e33381",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/86245049809cb3a8bac47ee08d19e71aa205e5bfc61e896b15773d07c97fde52.png"
+  },
+  {
+    "symbol": "AMKRc",
+    "name": "Amkor Technology, Inc.",
+    "address": "0xb2000000000000000000002c8b0e3d7ff26f81a0",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/4034acc771c0aece5897b38efbf035eb6d3eb2031e58ed865e04f461846c3983.png"
+  },
+  {
+    "symbol": "ANFc",
+    "name": "Abercrombie & Fitch Co.",
+    "address": "0xb20000000000000000000019641b253b3e2c8a24",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/83ad1856b80683f98fec4ccf500a8e49bfc1888995619d656e96963cd89f14c5.png"
   },
   {
     "symbol": "ANTc",
@@ -63,25 +84,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/6f948c36b346f9bd0face90badfd77372fc4faf2dc0ff1440669cb5d65520982.png"
   },
   {
-    "symbol": "BALLc",
-    "name": "Ball Corporation",
-    "address": "0xb200000000000000000000747bffa52fe2c2510b",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/3ebdeb56c8aea4c3b03f1eb73c183d0985bc7b60a96223cd602992406a78801f.png"
-  },
-  {
     "symbol": "BEc",
     "name": "Bloom Energy Corporation",
     "address": "0xb20000000000000000000016f9dfe862feba122b",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/d70bb7fb735dcde077a73666df4739c3ef2c8eb23033fd6dc863f1693e5fa80b.png"
-  },
-  {
-    "symbol": "BIIBc",
-    "name": "Biogen Inc.",
-    "address": "0xb20000000000000000000077bbd6469ecfe8c0b4",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/4b96d09f729e26e9c18e961b7a3c92e404fb0a624622e99732bf49107b6038a8.png"
   },
   {
     "symbol": "BIRDc",
@@ -119,25 +126,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/df682d9b11927d20f3da75fe66373422d9144cf66d5dce5c1c1ec555a24662c4.png"
   },
   {
-    "symbol": "CBRSc",
-    "name": "Cerebras Systems Inc.",
-    "address": "0xb200000000000000000000720133eedf525f93e2",
-    "decimals": 8,
-    "icon": null
-  },
-  {
     "symbol": "CELHc",
     "name": "Celsius Holdings, Inc.",
     "address": "0xb2000000000000000000004161b4168d03841511",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/2868c17965826915adbdcd0a2f21fe4f08dadd00f5ab51fc571ced0c04145ebc.png"
-  },
-  {
-    "symbol": "CIFRc",
-    "name": "Cipher Digital Inc.",
-    "address": "0xb200000000000000000000690275843b6e246286",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/921f1d48585625dde39570f4e406d9f019e1189be2b92dae5be6a7b7ec540212.png"
   },
   {
     "symbol": "CLOVc",
@@ -182,6 +175,20 @@
     "icon": "https://metadata.coinbase.com/equity_icons/8ef91f9b4a3c56bad3185c9700dd534577c7726dd68feb8f6f6c6df8f2a1516c.png"
   },
   {
+    "symbol": "DDOGc",
+    "name": "Datadog, Inc.",
+    "address": "0xb2000000000000000000002c99976e240ed773e6",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/b31b679607938fc4db70bceaa7ddf512ca60e2701808bf9947415c36563d40af.png"
+  },
+  {
+    "symbol": "DELLc",
+    "name": "Dell Technologies Inc.",
+    "address": "0xb20000000000000000000050fe6d1ef35b02e8fd",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/fcf604783f4dbaae3f3ff765f8cf36714812d03aca9aa0d18e4b003cf60a28cb.png"
+  },
+  {
     "symbol": "DJTc",
     "name": "Trump Media & Technology Group Corp.",
     "address": "0xb200000000000000000000428e3a3eebbb20692b",
@@ -189,25 +196,18 @@
     "icon": "https://metadata.coinbase.com/equity_icons/eb816a29bbe55360569198a1a25f02299c0272504161766c10a25b3d9c58774a.png"
   },
   {
-    "symbol": "EATc",
-    "name": "Brinker International, Inc.",
-    "address": "0xb200000000000000000000808e9cca9ed8e4da61",
+    "symbol": "DNUTc",
+    "name": "Krispy Kreme, Inc.",
+    "address": "0xb2000000000000000000005c41b0018612629072",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/cc66204d35898ec0f32c2079df846a14054150c4c72942754a04d56388ab6d6c.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/3e9c7099fb23ec147d68098e178c23f5e1063ff1b553fdaaf5c8fe5ec7812a0b.png"
   },
   {
-    "symbol": "ELFc",
-    "name": "e.l.f. Beauty, Inc.",
-    "address": "0xb2000000000000000000006b7f6966ee0453e251",
+    "symbol": "FIGc",
+    "name": "Figma, Inc.",
+    "address": "0xb2000000000000000000003fa80315bfd87efed8",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/9d61ba02eb2c7b9998871d3e28c5a6016da42cee433ad2890666d53d6c3d1792.png"
-  },
-  {
-    "symbol": "ENPHc",
-    "name": "Enphase Energy, Inc.",
-    "address": "0xb2000000000000000000007a90b2d9ed101035a8",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/220762aafa4e62d4fc771a4555da809ee2519106a479f56a05f70b7022b95e73.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/a11a12aec7fb79bad068920259f0ebc9e6e790a64cb7f7b9d5359508980e235a.png"
   },
   {
     "symbol": "FIGRc",
@@ -217,18 +217,18 @@
     "icon": null
   },
   {
-    "symbol": "GLXYc",
-    "name": "Galaxy Digital Inc.",
-    "address": "0xb2000000000000000000006de7888c3fffd803ac",
+    "symbol": "FLYc",
+    "name": "Firefly Aerospace Inc.",
+    "address": "0xb2000000000000000000004fc7a0c25178a0d633",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/5552ece21c7080f00f1e554dc82e226841ae65e625622eaa00a2ca847e22df2b.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/e433bbc3151aabc39daaedbc7a2702754da69d3e55f6c0b87f081e18833a0f34.png"
   },
   {
-    "symbol": "GMEc",
-    "name": "GameStop Corp.",
-    "address": "0xb2000000000000000000007790ed6e48e06ed935",
+    "symbol": "FUNc",
+    "name": "Six Flags Entertainment Corporation",
+    "address": "0xb2000000000000000000000199ae48796c61909e",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/3c421afc3407038dbc631169eb67566659e55a70a932156d64c2f863a1119a58.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/c4d4e396530ee18adc35da49f735bb3867ff3f90e0adfd265ef4fbef5b584c75.png"
   },
   {
     "symbol": "GOOGLc",
@@ -245,11 +245,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/c5c723e9033c85cb8ee016a0674a3e1bdc0b2d3027a86aeb8108895479f22a3b.png"
   },
   {
-    "symbol": "HOODc",
-    "name": "Robinhood Markets, Inc.",
-    "address": "0xb2000000000000000000006f944897540579d3f2",
+    "symbol": "HOGc",
+    "name": "Harley-Davidson, Inc.",
+    "address": "0xb2000000000000000000001faa7fa5ef4184ede5",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/82d198cb98731cba0ce74c93cbb9bf9a2788182a335de038c3b926a56f5461f1.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/9a90166a0114e6ba5e5c1d040a223f2963960a8f85031b6c813178e9ed172d20.png"
   },
   {
     "symbol": "HTZc",
@@ -257,20 +257,6 @@
     "address": "0xb2000000000000000000002601c5c94f435da168",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/b396ed85244f93f0b85fb135c2e5090638f65393b49854637e168d77d2180020.png"
-  },
-  {
-    "symbol": "HUTc",
-    "name": "Hut 8 Corp.",
-    "address": "0xb2000000000000000000006ee1c139a723872e09",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/6e5c70af1553b6d63ceba6dd136c7851ab399d2f3b9a7a7311d7b03230a36d3c.png"
-  },
-  {
-    "symbol": "IBRXc",
-    "name": "ImmunityBio, Inc.",
-    "address": "0xb20000000000000000000077d13d6c79b6c11c5a",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/961698841f64be9b00b74675f116d9b348995b0f2b840cb6f9e007c2128a9fc6.png"
   },
   {
     "symbol": "INTCc",
@@ -292,6 +278,13 @@
     "address": "0xb2000000000000000000002f7bd112b645574214",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/4b262dd99a0fc00aebd8fd124346301a7aaa701165c3c178e6bb90636989a694.png"
+  },
+  {
+    "symbol": "ITc",
+    "name": "Gartner, Inc.",
+    "address": "0xb20000000000000000000042cbbae483635c3774",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/2ba4e60cc00c9d299a2c21bb99a2aacbfe60f6bcabb860bcebb67abe0e48a6b8.png"
   },
   {
     "symbol": "KSSc",
@@ -322,11 +315,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/4a98158f65a436fb2aa84543576ef1e3fc59c8d546df145d379697b1f0850d40.png"
   },
   {
-    "symbol": "METAc",
-    "name": "Meta Platforms Inc.",
-    "address": "0xb2000000000000000000008bc8786b856e61707c",
+    "symbol": "MNSTc",
+    "name": "Monster Beverage Corporation",
+    "address": "0xb2000000000000000000005bcde0a6926919fef9",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/1cedbfb3caee9498470945ff5041715b8c90921d904b3567a43bc4df82069e66.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/607d84c3f2f7dc59fbb9bcf3b497700136c9032f3ffea3887867040cbb10a919.png"
   },
   {
     "symbol": "MPc",
@@ -385,32 +378,25 @@
     "icon": "https://metadata.coinbase.com/equity_icons/a439a52a14be6becd7b40d129b295d675b9cde07a4014813e367ebd223ce4c1a.png"
   },
   {
-    "symbol": "NOWc",
-    "name": "ServiceNow, Inc.",
-    "address": "0xb20000000000000000000082cd2c7801305808df",
+    "symbol": "NTLAc",
+    "name": "Intellia Therapeutics, Inc.",
+    "address": "0xb20000000000000000000054a4a3659b55272125",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/441e542d8b289310e00576923841871bf3df702907b6a5be7ffa19b58e63caf7.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/96d555d8d2c7702da0de5b46dfcc46969432ffc789a658040c08c7cd26242073.png"
   },
   {
-    "symbol": "NVDAc",
-    "name": "NVIDIA Corporation",
-    "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+    "symbol": "NVTSc",
+    "name": "Navitas Semiconductor Corporation",
+    "address": "0xb2000000000000000000002a0ec8f8861ce98983",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/9c628265e84c62facf7b0449d7705d1d40eb54dc3f81e4301934229242c81358.png"
   },
   {
-    "symbol": "NVOc",
-    "name": "Novo Nordisk A/S",
-    "address": "0xb2000000000000000000008d5328e9208773dc58",
+    "symbol": "OKTAc",
+    "name": "Okta, Inc.",
+    "address": "0xb2000000000000000000002570652530a5e0f771",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/40e22cff092db9b0a95196d7105afde4145299332eb5794b58562382c0ac00dc.png"
-  },
-  {
-    "symbol": "ONc",
-    "name": "ON Semiconductor Corporation",
-    "address": "0xb20000000000000000000085367ee92c15b5f613",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/97b1e2598368c182ec210eb422144c8c9d5953e1ca77d344b46510372a6deeac.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/afc4db375bf99fd3f7a67d2a9ef7247546c849f3b2e752f4b9715ae832d263d4.png"
   },
   {
     "symbol": "OPENc",
@@ -427,6 +413,13 @@
     "icon": "https://metadata.coinbase.com/equity_icons/37fc406ca612c0231f6aba50bdcb1e8057958a075da45d718723986b8ddffd98.png"
   },
   {
+    "symbol": "OUSTc",
+    "name": "Ouster, Inc.",
+    "address": "0xb200000000000000000000314b9f5f580168766a",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/415b579e4e0252bb85277c3a6e204f4dca9a2c407db8d4e7b0521704d718147e.png"
+  },
+  {
     "symbol": "PFEc",
     "name": "Pfizer Inc",
     "address": "0xb20000000000000000000018fe7ec7d6dfeeb528",
@@ -439,20 +432,6 @@
     "address": "0xb20000000000000000000011b20aebe0bd567f1c",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/945242a0379fafaf5b90854a26e21a8472432cf49771c738bf7a09c97e4cfde4.png"
-  },
-  {
-    "symbol": "PLTRc",
-    "name": "Palantir Technologies Inc.",
-    "address": "0xb2000000000000000000007d16372840df4dabbe",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/cb8ee560fcd2d52473592e8dbbe3ab4f3e75f4732405a1acbfff8dfc652dd602.png"
-  },
-  {
-    "symbol": "PMc",
-    "name": "Philip Morris International Inc.",
-    "address": "0xb2000000000000000000008fc2a8c23cf5937b66",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/5740046bda77406610064923501b2e41cf39c3ec93256a9d981dadd61faa51c4.png"
   },
   {
     "symbol": "PURRc",
@@ -469,11 +448,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/b0023876e88d8c35430d618a5008e423023187143d62f22977c95a29ae59f276.png"
   },
   {
-    "symbol": "PZZAc",
-    "name": "Papa John’s International, Inc.",
-    "address": "0xb20000000000000000000068987dacde1db79cd4",
+    "symbol": "QBTSc",
+    "name": "D-Wave Quantum Inc.",
+    "address": "0xb2000000000000000000000d46361d597f543d06",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/0a00d14b4caa708d6beacbeaa6e3708e495f98721c182169a80577684e36649f.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/4e4e60b7fcaaa07c2ae6b9d4ad8f66369c287684dd11c0e28555497a5844e568.png"
   },
   {
     "symbol": "QCOMc",
@@ -481,6 +460,20 @@
     "address": "0xb2000000000000000000005672d78eff30d24665",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/0018b31e57120d7044a97ae6e4d5a62eb76db4f9bef4dc658706e7198c4d47e5.png"
+  },
+  {
+    "symbol": "QNTc",
+    "name": "Quantinuum Inc.",
+    "address": "0xb2000000000000000000003963c3beaa3eba9bfc",
+    "decimals": 8,
+    "icon": null
+  },
+  {
+    "symbol": "QXOc",
+    "name": "QXO, Inc.",
+    "address": "0xb2000000000000000000000cd31253817b36f88a",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/76e8c033699c82738072f1729a370ac22680edf24524a7d25fa91e18eacebca9.png"
   },
   {
     "symbol": "RBLXc",
@@ -497,6 +490,13 @@
     "icon": "https://metadata.coinbase.com/equity_icons/b10e490495d7918a3b6ae1281f416cb608a4642ba05ec442ed14546b40c8936d.png"
   },
   {
+    "symbol": "REGNc",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "address": "0xb2000000000000000000006377b3c06a3e3e9ae5",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/30b26ec93b17d2d4f1b2927c9faa67624e367f4aff44532f5cbbecea402039ac.png"
+  },
+  {
     "symbol": "RIVNc",
     "name": "Rivian Automotive, Inc.",
     "address": "0xb2000000000000000000003e4249c65bd6c037d9",
@@ -509,6 +509,20 @@
     "address": "0xb200000000000000000000000d3176ee4af1102d",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/4dde0edccaaf5a6e62a814beeef58402cc8a1aba58ca6aab50f65b2ae28d1127.png"
+  },
+  {
+    "symbol": "ROKc",
+    "name": "Rockwell Automation, Inc.",
+    "address": "0xb200000000000000000000252c42b75f49dacf59",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/e50d5cf3d9f52282c7fafa81db248d06a2ddca806852dd0e91d8348812aeb5f0.png"
+  },
+  {
+    "symbol": "RUMc",
+    "name": "RUM Group Inc.",
+    "address": "0xb2000000000000000000000f28146eb28ea2835b",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/fda34b956229ed86b171f0f342c5d820d58fa712e0559f5243793ef98e7dfbe4.png"
   },
   {
     "symbol": "RXRXc",
@@ -546,11 +560,25 @@
     "icon": "https://metadata.coinbase.com/equity_icons/d60ca6d297c51ce1dbab713c3ea1fd66f0ff0c79f48b8958521ec7b01f67cabe.png"
   },
   {
+    "symbol": "SMCIc",
+    "name": "Super Micro Computer, Inc.",
+    "address": "0xb20000000000000000000065f11d53a1e442bb84",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/5383707d303514bdefb7c7b60232cdad19bf51731ee8aee41101c3bb0c8fd1e6.png"
+  },
+  {
     "symbol": "SMPLc",
     "name": "The Simply Good Foods Company",
     "address": "0xb2000000000000000000001409f816682b7772b7",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/bb5b6db40535a12593bc151a8df38fbe094c8fa95ed5f52ba03ab64b7be7cbbb.png"
+  },
+  {
+    "symbol": "SNAPc",
+    "name": "Snap Inc.",
+    "address": "0xb2000000000000000000003f265ab1f74dd89ac0",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/37740040f93946f33ca80a4a0b99e221ae42d2b01c05372a1fc3bda78711567c.png"
   },
   {
     "symbol": "SNDKc",
@@ -581,11 +609,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/9fd38760895467cb7177810563240bc13c9ba1b4727efb4a43ed6aa3c354a7b5.png"
   },
   {
-    "symbol": "SPCXc",
-    "name": "Space Exploration Technologies Corp.",
-    "address": "0xb2000000000000000000007b9fcbd005511acbd5",
+    "symbol": "STZc",
+    "name": "Constellation Brands, Inc.",
+    "address": "0xb2000000000000000000001ac12227a8ae0ef3ac",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/79fa65beabbe27c7b84a38b8f67a492793a0c203a5312c8feddc23e4b7c66b79.png"
+    "icon": "https://metadata.coinbase.com/equity_icons/167394b7046ca7d39d932b055788ee4ecff943d1770245a160018097a6d0d319.png"
   },
   {
     "symbol": "SWBIc",
@@ -593,6 +621,13 @@
     "address": "0xb2000000000000000000003fe90a64263b7f9e74",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/e6196bb22f98ffd083cf2611d68c0d5e6ff5c712f257b4195cdcbe461dbdf730.png"
+  },
+  {
+    "symbol": "TEAMc",
+    "name": "Atlassian Corporation",
+    "address": "0xb2000000000000000000004217b9b4f6f6acb7b8",
+    "decimals": 8,
+    "icon": "https://metadata.coinbase.com/equity_icons/255e210758eec13701887bebedb4bfb48b58dd8ebf83f77a2b7c6cb0b41a2433.png"
   },
   {
     "symbol": "TKRc",
@@ -607,20 +642,6 @@
     "address": "0xb2000000000000000000001e800a7f5189430cd0",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png"
-  },
-  {
-    "symbol": "TTDc",
-    "name": "The Trade Desk, Inc.",
-    "address": "0xb2000000000000000000008baf7bb82e4c37743f",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/d970b958126644d80b338172d4952891a64c309fc3b82cf57362ae4f2c663f8a.png"
-  },
-  {
-    "symbol": "UAAc",
-    "name": "Under Armour, Inc.",
-    "address": "0xb200000000000000000000879a74c76c73a27d71",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/4441d4b1824a4a8ff41a9665a8c53fdf540ff2c3a5183a260b75d1313ac82064.png"
   },
   {
     "symbol": "ULc",
@@ -644,18 +665,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/4f7e35bb8f69121d81f921b472896929dde9dd00fce4976fea947b2231d8924c.png"
   },
   {
-    "symbol": "VSTc",
-    "name": "Vistra Corp.",
-    "address": "0xb20000000000000000000079dc24fe2fbd09110f",
+    "symbol": "VOYGc",
+    "name": "Voyager Technologies, Inc.",
+    "address": "0xb2000000000000000000004f13a2441d3c82ee54",
     "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/5149ad156561c56febae1107978defb8782325f42a69ed77bdec6ba2330a5a4f.png"
-  },
-  {
-    "symbol": "Wc",
-    "name": "Wayfair Inc.",
-    "address": "0xb20000000000000000000089bc72c3e637a02adb",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/6e69d105351da355eb4b1f74b4bfd6a0a6ee157da4333c85f2da7af093068a2b.png"
+    "icon": null
   },
   {
     "symbol": "WENc",
@@ -665,25 +679,11 @@
     "icon": "https://metadata.coinbase.com/equity_icons/7a8682560961723731658ecacaf7572293d641a4f92a87e58c8f923d45ae3669.png"
   },
   {
-    "symbol": "WOLFc",
-    "name": "Wolfspeed, Inc.",
-    "address": "0xb2000000000000000000008df9bc22db1d7da2a5",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/f8765047f39789098736c000fc4b342aaac09ad5922364fb0bba1d61d5fc3c14.png"
-  },
-  {
     "symbol": "WULFc",
     "name": "TeraWulf Inc.",
     "address": "0xb200000000000000000000432a1d2bd864acec82",
     "decimals": 8,
     "icon": "https://metadata.coinbase.com/equity_icons/8c4cfd6ed235405fcfb9c315b8ad81e1d0f91fc09aa1031775906e86d405a7a3.png"
-  },
-  {
-    "symbol": "WWc",
-    "name": "WW International, Inc.",
-    "address": "0xb20000000000000000000089221e238277d52515",
-    "decimals": 8,
-    "icon": "https://metadata.coinbase.com/equity_icons/477529de304b588a517c285b9004876a92b333303f2582e17b3f7722972cd637.png"
   },
   {
     "symbol": "YETIc",
