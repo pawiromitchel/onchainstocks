@@ -497,13 +497,6 @@
     "icon": "https://api.coinbase.com/v1/tokenized-stocks/images/RBLXc.png"
   },
   {
-    "symbol": "REGNc",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "address": "0xb2000000000000000000006377b3c06a3e3e9ae5",
-    "decimals": 8,
-    "icon": "https://api.coinbase.com/v1/tokenized-stocks/images/REGNc.png"
-  },
-  {
     "symbol": "RIVNc",
     "name": "Rivian Automotive, Inc.",
     "address": "0xb2000000000000000000003e4249c65bd6c037d9",
@@ -635,6 +628,13 @@
     "address": "0xb20000000000000000000049b9fc3b3c8c9402ff",
     "decimals": 8,
     "icon": "https://api.coinbase.com/v1/tokenized-stocks/images/TKRc.png"
+  },
+  {
+    "symbol": "TLTc",
+    "name": "iShares 20+ Year Treasury Bond ETF",
+    "address": "0xb20000000000000000000062f9450166b8366f3c",
+    "decimals": 8,
+    "icon": "https://api.coinbase.com/v1/tokenized-stocks/images/TLTc.png"
   },
   {
     "symbol": "TSLAc",
